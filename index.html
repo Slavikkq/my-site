@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="М’якенький Колосок — пекарня у Львові. Свіжа випічка, натуральні інгредієнти та затишок у кожному шматочку."
+    />
+    <title>М’якенький Колосок — свіжа випічка у Львові</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header" id="home">
+      <nav class="header-inner container">
+        <a class="brand" href="#home">
+          <img
+            class="brand-logo"
+            src="img/logo-optimized.svg"
+            alt=""
+            width="73"
+            height="72"
+          />
+          <span class="brand-name">М’якенький<br />Колосок</span>
+        </a>
+
+        <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+        <label class="burger" for="nav-toggle">
+          <span></span>
+        </label>
+        <div class="header-menu">
+          <ul class="nav-list">
+            <li class="nav-list-item">
+              <a class="nav-list-link" href="#products">Наша випічка</a>
+            </li>
+            <li class="nav-list-item">
+              <a class="nav-list-link" href="#advantages">Наші переваги</a>
+            </li>
+            <li class="nav-list-item">
+              <a class="nav-list-link" href="#about">Про нас</a>
+            </li>
+            <li class="nav-list-item">
+              <a class="nav-list-link" href="#contacts">Контакти</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-inner container">
+          <div class="hero-content">
+            <h1 class="hero-title hero-title-animated" id="hero-title">
+              Тепло з печі — щодня!
+            </h1>
+            <p class="hero-text hero-text-animated">
+              Свіжа випічка, ароматна кава та трохи затишку у кожному шматочку.
+            </p>
+            <a class="btn btn--accent hero-button-animated" href="#contacts"
+              >Замовити</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="products section container" id="products">
+        <h2 class="section-title" id="products-title">Наша випічка</h2>
+
+        <ul class="products-list">
+          <li class="products-item">
+            <article class="card">
+              <img
+                class="card-image"
+                src="img/classic-croissant.webp"
+                alt="Золотистий класичний круасан"
+                width="298"
+                height="300"
+                loading="lazy"
+              />
+              <div class="card-content">
+                <h3 class="card-title">Класичний круасан</h3>
+                <p class="card-price">85 грн</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="products-item">
+            <article class="card">
+              <img
+                class="card-image"
+                src="img/chocolate-croissant.webp"
+                alt="Круасан із шоколадною начинкою"
+                width="299"
+                height="300"
+                loading="lazy"
+              />
+              <div class="card-content">
+                <h3 class="card-title">Круасан з шоколадом</h3>
+                <p class="card-price">90 грн</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="products-item">
+            <article class="card">
+              <img
+                class="card-image"
+                src="img/cinnamon-bun.webp"
+                alt="Спіральна булочка з корицею"
+                width="299"
+                height="300"
+                loading="lazy"
+              />
+              <div class="card-content">
+                <h3 class="card-title">Булочка з корицею</h3>
+                <p class="card-price">80 грн</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="products-item">
+            <article class="card">
+              <img
+                class="card-image"
+                src="img/chocolate-cookie.webp"
+                alt="Печиво зі шматочками шоколаду"
+                width="298"
+                height="300"
+                loading="lazy"
+              />
+              <div class="card-content">
+                <h3 class="card-title">Печиво з шоколадною крихтою</h3>
+                <p class="card-price">65 грн</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="products-item">
+            <article class="card">
+              <img
+                class="card-image"
+                src="img/apple-strudel.webp"
+                alt="Яблучний штрудель на тарілці"
+                width="298"
+                height="300"
+                loading="lazy"
+              />
+              <div class="card-content">
+                <h3 class="card-title">Яблучний штрудель</h3>
+                <p class="card-price">100 грн</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="products-item">
+            <article class="card">
+              <img
+                class="card-image"
+                src="img/poppy-bun.webp"
+                alt="Булочка з маковою начинкою"
+                width="298"
+                height="300"
+                loading="lazy"
+              />
+              <div class="card-content">
+                <h3 class="card-title">Макова булочка</h3>
+                <p class="card-price">75 грн</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="advantages section container" id="advantages">
+        <h2 class="section-title" id="advantages-title">Наші переваги</h2>
+
+        <div class="advantages-layout">
+          <p class="advantages-caption">Чому обирають нас?</p>
+
+          <ol class="advantages-list">
+            <li class="advantages-item">
+              <article class="advantage">
+                <span class="advantage-number">01</span>
+                <h3 class="advantage-title">Свіжа випічка</h3>
+              </article>
+            </li>
+
+            <li class="advantages-item">
+              <article class="advantage">
+                <span class="advantage-number">02</span>
+                <h3 class="advantage-title">Натуральні інгредієнти</h3>
+              </article>
+            </li>
+
+            <li class="advantages-item">
+              <article class="advantage">
+                <span class="advantage-number">03</span>
+                <h3 class="advantage-title">Власне виробництво</h3>
+              </article>
+            </li>
+
+            <li class="advantages-item">
+              <article class="advantage">
+                <span class="advantage-number">04</span>
+                <h3 class="advantage-title">З любов’ю до деталей</h3>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="about section container" id="about">
+        <h2 class="section-title" id="about-title">Про нас</h2>
+
+        <div class="about-inner">
+          <img
+            class="about-image"
+            src="img/about.webp"
+            alt="Полиці нашої пекарні зі свіжим хлібом і випічкою"
+            width="514"
+            height="467"
+            loading="lazy"
+          />
+
+          <div class="about-content">
+            <h3 class="about-headline">Трохи більше, ніж просто пекарня</h3>
+
+            <p class="about-text">
+              Ми створили нашу пекарню як місце, куди хочеться повертатися.
+              Щоранку ми замішуємо тісто, випікаємо свіжий хліб та десерти й
+              наповнюємо простір ароматом, який знайомий кожному з дитинства.
+            </p>
+
+            <p class="about-text">
+              Для нас важливі прості речі: якісні інгредієнти, чесний смак і
+              любов до того, що ми робимо. Саме тому кожен виріб проходить наші
+              руки — від першого замісу до моменту, коли потрапляє до вас.
+            </p>
+
+            <dl class="stats">
+              <div class="stats-item">
+                <dt class="stats-label">років випікаємо</dt>
+                <dd class="stats-value">10+</dd>
+              </div>
+
+              <div class="stats-item">
+                <dt class="stats-label">видів випічки</dt>
+                <dd class="stats-value">30+</dd>
+              </div>
+
+              <div class="stats-item">
+                <dt class="stats-label">свіжості щодня</dt>
+                <dd class="stats-value">100%</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero-video" aria-labelledby="hero-video-title">
+        <video
+          class="hero-video__media"
+          src="img/bakery.mp4"
+          poster="img/video-poster.webp"
+          autoplay
+          muted
+          loop
+          playsinline
+          aria-hidden="true"
+        ></video>
+        <div class="container hero-video__inner">
+          <h2 class="hero-video__title" id="hero-video-title">
+            Як народжується наша випічка
+          </h2>
+          <p class="hero-video__text">
+            Свіжий хліб, ароматні круасани та затишок щодня.
+          </p>
+          <a class="btn btn--accent" href="#products">Переглянути випічку</a>
+        </div>
+      </section>
+
+      <section class="contacts section container" id="contacts">
+        <h2 class="section-title" id="contacts-title">Контакти</h2>
+
+        <div class="contacts-inner">
+          <a
+            class="contacts-map"
+            href="https://www.google.com/maps/search/?api=1&amp;query=вул.+Вірменська,+24,+Львів"
+          >
+            <img
+              class="contacts-image"
+              src="img/map.webp"
+              alt="Карта розташування пекарні на вулиці Вірменській, 24, у Львові"
+              width="631"
+              height="468"
+              loading="lazy"
+            />
+          </a>
+
+          <address class="contacts-address">
+            <ul class="contacts-list">
+              <li class="contacts-item">
+                <a class="contacts-link" href="tel:+380672451863">
+                  Номер&nbsp;телефону:&nbsp;+380&nbsp;67&nbsp;245&nbsp;18&nbsp;63
+                </a>
+              </li>
+
+              <li class="contacts-item">
+                <a
+                  class="contacts-link"
+                  href="mailto:pekarnia_kolosok@gmail.com"
+                >
+                  Ел. пошта: pekarnia_kolosok@gmail.com
+                </a>
+              </li>
+
+              <li class="contacts-item">
+                <a
+                  class="contacts-link"
+                  href="https://www.instagram.com/kolosok.pekarnia/"
+                >
+                  Instagram: @kolosok.pekarnia
+                </a>
+              </li>
+
+              <li class="contacts-item">
+                <a
+                  class="contacts-link"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=вул.+Вірменська,+24,+Львів"
+                >
+                  Локація: вул. Вірменська, 24, Львів
+                </a>
+              </li>
+            </ul>
+          </address>
+        </div>
+      </section>
+
+      <section class="pricing section container" id="pricing">
+        <h2 class="section-title">Наші набори та ціни</h2>
+
+        <p class="pricing-intro">
+          Обирайте готовий набір свіжої випічки для себе, родини або особливої
+          події.
+        </p>
+
+        <div class="pricing-grid">
+          <article class="plan">
+            <h3 class="plan-name">Сніданковий</h3>
+            <p class="plan-description">Для приємного початку дня</p>
+
+            <p class="plan-price">150 <span>грн</span></p>
+
+            <ul class="plan-list">
+              <li>Класичний круасан</li>
+              <li>Булочка з корицею</li>
+              <li>Свіже печиво</li>
+            </ul>
+
+            <a class="btn btn-ghost plan-button" href="#order-form">
+              Замовити сніданковий набір
+            </a>
+          </article>
+
+          <article class="plan plan-featured">
+            <span class="plan-badge">Найпопулярніший</span>
+
+            <h3 class="plan-name">Сімейний</h3>
+            <p class="plan-description">Для затишного сімейного чаювання</p>
+
+            <p class="plan-price">350 <span>грн</span></p>
+
+            <ul class="plan-list">
+              <li>Два класичні круасани</li>
+              <li>Два круасани з шоколадом</li>
+              <li>Булочка з корицею</li>
+              <li>Печиво з шоколадом</li>
+            </ul>
+
+            <a class="btn btn-accent plan-button" href="#order-form">
+              Замовити сімейний набір
+            </a>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan-name">Святковий</h3>
+            <p class="plan-description">Для особливих моментів і гостей</p>
+
+            <p class="plan-price">600 <span>грн</span></p>
+
+            <ul class="plan-list">
+              <li>Яблучний штрудель</li>
+              <li>Чотири круасани на вибір</li>
+              <li>Дві макові булочки</li>
+              <li>Печиво з шоколадом</li>
+            </ul>
+
+            <a class="btn btn-ghost plan-button" href="#order-form">
+              Замовити святковий набір
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="order-section section container" id="order-form">
+        <h2 class="section-title">Замовити випічку</h2>
+
+        <form
+          class="order-form"
+          action="https://formspree.io/f/mbgowbla"
+          method="post"
+        >
+          <fieldset class="order-form-group">
+            <legend class="order-form-legend">Ваші контакти</legend>
+
+            <label class="order-form-label" for="order-name">Ім’я</label>
+            <input
+              class="order-form-field"
+              type="text"
+              id="order-name"
+              name="name"
+              placeholder="Ваше ім’я"
+              autocomplete="name"
+              required
+            />
+
+            <label class="order-form-label" for="order-phone">Телефон</label>
+            <input
+              class="order-form-field"
+              type="tel"
+              id="order-phone"
+              name="phone"
+              placeholder="+380XXXXXXXXX"
+              pattern="\+380[0-9]{9}"
+              title="Введіть номер у форматі +380XXXXXXXXX"
+              autocomplete="tel"
+              required
+            />
+
+            <label class="order-form-label" for="order-email"
+              >Електронна пошта</label
+            >
+            <input
+              class="order-form-field"
+              type="email"
+              id="order-email"
+              name="email"
+              placeholder="example@email.com"
+              autocomplete="email"
+              required
+            />
+
+            <label class="order-form-label" for="order-date"
+              >Бажана дата отримання</label
+            >
+            <input
+              class="order-form-field"
+              type="date"
+              id="order-date"
+              name="date"
+              required
+            />
+          </fieldset>
+
+          <fieldset class="order-form-group">
+            <legend class="order-form-legend">Деталі замовлення</legend>
+
+            <label class="order-form-label" for="order-product"
+              >Оберіть випічку</label
+            >
+            <select
+              class="order-form-field"
+              id="order-product"
+              name="product"
+              required
+            >
+              <option value="">Оберіть зі списку</option>
+              <option value="Класичний круасан">Класичний круасан</option>
+              <option value="Круасан з шоколадом">Круасан з шоколадом</option>
+              <option value="Булочка з корицею">Булочка з корицею</option>
+              <option value="Печиво з шоколадною крихтою">
+                Печиво з шоколадною крихтою
+              </option>
+              <option value="Яблучний штрудель">Яблучний штрудель</option>
+              <option value="Макова булочка">Макова булочка</option>
+            </select>
+
+            <label class="order-form-label" for="order-quantity"
+              >Кількість</label
+            >
+            <input
+              class="order-form-field"
+              type="number"
+              id="order-quantity"
+              name="quantity"
+              min="1"
+              max="50"
+              value="1"
+              required
+            />
+
+            <span class="order-form-label">Як з вами зв’язатися?</span>
+            <div class="order-form-choices">
+              <label class="order-form-choice" for="contact-call">
+                <input
+                  type="radio"
+                  id="contact-call"
+                  name="contact"
+                  value="Телефон"
+                  checked
+                />
+                Зателефонувати
+              </label>
+              <label class="order-form-choice" for="contact-email">
+                <input
+                  type="radio"
+                  id="contact-email"
+                  name="contact"
+                  value="Електронна пошта"
+                />
+                Написати на пошту
+              </label>
+            </div>
+
+            <label class="order-form-label" for="order-comment"
+              >Коментар до замовлення</label
+            >
+            <textarea
+              class="order-form-field order-form-textarea"
+              id="order-comment"
+              name="comment"
+              rows="4"
+              minlength="5"
+              maxlength="500"
+              placeholder="Ваші побажання"
+            ></textarea>
+
+            <label
+              class="order-form-choice order-form-agreement"
+              for="order-agreement"
+            >
+              <input
+                type="checkbox"
+                id="order-agreement"
+                name="agreement"
+                required
+              />
+              Погоджуюсь на обробку персональних даних
+            </label>
+          </fieldset>
+
+          <button class="order-form-submit" type="submit">
+            Надіслати замовлення
+          </button>
+        </form>
+      </section>
+
+      <section class="price-section section container" id="price-table">
+        <h2 class="section-title">Прайс-лист</h2>
+
+        <div class="price-table-wrap">
+          <table class="price-table">
+            <caption>
+              Ціни на випічку пекарні «М’якенький Колосок»
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Назва</th>
+                <th scope="col">Категорія</th>
+                <th scope="col">Ціна</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Класичний круасан</th>
+                <td>Круасани</td>
+                <td>85 грн</td>
+              </tr>
+              <tr>
+                <th scope="row">Круасан з шоколадом</th>
+                <td>Круасани</td>
+                <td>90 грн</td>
+              </tr>
+              <tr>
+                <th scope="row">Булочка з корицею</th>
+                <td>Булочки</td>
+                <td>80 грн</td>
+              </tr>
+              <tr>
+                <th scope="row">Печиво з шоколадною крихтою</th>
+                <td>Печиво</td>
+                <td>65 грн</td>
+              </tr>
+              <tr>
+                <th scope="row">Яблучний штрудель</th>
+                <td>Десерти</td>
+                <td>100 грн</td>
+              </tr>
+              <tr>
+                <th scope="row">Макова булочка</th>
+                <td>Булочки</td>
+                <td>75 грн</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner container">
+        <div class="footer-brand">
+          <a class="brand" href="#home">
+            <img
+              class="brand-logo"
+              src="img/logo-optimized.svg"
+              alt=""
+              width="73"
+              height="72"
+              loading="lazy"
+            />
+            <span class="brand-name">М’якенький<br />Колосок</span>
+          </a>
+
+          <p class="footer-text">
+            Тепло з печі — щодня.<br />
+            Свіжа випічка, натуральні інгредієнти та затишок у кожному шматочку.
+          </p>
+        </div>
+
+        <nav class="footer-nav">
+          <h2 class="footer-title" id="footer-nav-title">Навігація</h2>
+
+          <ul class="nav-list nav-list--vertical">
+            <li class="nav-list-item">
+              <a class="nav-list-link" href="#home">Головна</a>
+            </li>
+            <li class="nav-list-item">
+              <a class="nav-list-link" href="#products">Наша випічка</a>
+            </li>
+            <li class="nav-list-item">
+              <a class="nav-list-link" href="#about">Про нас</a>
+            </li>
+            <li class="nav-list-item">
+              <a class="nav-list-link" href="#contacts">Контакти</a>
+            </li>
+          </ul>
+
+          <ul class="social-list">
+            <li class="social-list-item">
+              <a
+                class="social-list-link"
+                href="https://www.instagram.com/kolosok.pekarnia/"
+              >
+                <img
+                  src="img/icon-instagram.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                  loading="lazy"
+                />
+                <span>Instagram</span>
+              </a>
+            </li>
+            <li class="social-list-item">
+              <a class="social-list-link" href="https://www.facebook.com/">
+                <img
+                  src="img/icon-facebook.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                  loading="lazy"
+                />
+                <span>Facebook</span>
+              </a>
+            </li>
+            <li class="social-list-item">
+              <a
+                class="social-list-link"
+                href="mailto:pekarnia_kolosok@gmail.com"
+              >
+                <img
+                  src="img/icon-email.svg"
+                  alt=""
+                  width="32"
+                  height="32"
+                  loading="lazy"
+                />
+                <span>Ел. пошта</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <p class="footer-copyright container">
+        <small>© 2026 М’якенький Колосок</small>
+      </p>
+    </footer>
+  </body>
+</html>
